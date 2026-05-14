@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Environment variables — NEVER commit these
+.env
+*.env
+
+# Test files
+run_test.py
+seed_test_data.py
+test_*.py
+test_img.png
+
+# Logs
+uvicorn_out.txt
+uvicorn_err.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# UV lock files (not needed on Railway)
+uv-*.lock
